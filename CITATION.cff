@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you use this research or its source code, please cite this repository."
+title: "Solar UV Emission and Magnetic Complexity of Active Regions"
+authors:
+  - family-names: Sarkar
+    given-names: Priyansh
+type: software
+repository-code: "https://github.com/Priyansh2624/solar-uv-emission-analysis"
+keywords:
+  - Solar Physics
+  - Solar Active Regions
+  - Ultraviolet Emission
+  - Magnetic Complexity
+  - Hale Classification
+  - Solar Dynamics Observatory
+  - SDO AIA
+  - HMI SHARP
+  - Magnetic Flux
+  - Heliophysics
