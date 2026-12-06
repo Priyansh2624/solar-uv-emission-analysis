@@ -67,17 +67,6 @@ Active Region UV Intensity Extraction
 UV Emission vs. Magnetic Complexity Analysis
 ```
 
-## Applications
-
-The mapping datasets are used for:
-
-- Cross-referencing NOAA and HMI active-region identifiers.
-- Retrieving relevant HMI SHARP bitmap observations.
-- Associating magnetic classifications with observational data.
-- Supporting spatial alignment between HMI and AIA observations.
-- Linking extracted ultraviolet intensities with Hale magnetic classifications.
-- Maintaining consistency across the multi-year analysis.
-
 ## Important Considerations
 
 - NOAA active-region numbers and HARP numbers are independent identifiers.
