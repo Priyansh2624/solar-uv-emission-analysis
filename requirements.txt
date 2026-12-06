@@ -1,1 +1,26 @@
+# Core scientific computing
+numpy
+pandas
+scipy
 
+# Data visualization
+matplotlib
+
+# Astronomy and solar physics
+astropy
+sunpy[all]
+aiapy
+
+# JSOC data acquisition
+drms
+
+# Image processing and spatial reprojection
+reproject
+mpl-animators
+
+# Jupyter notebook environment
+jupyter
+ipykernel
+
+# Testing
+pytest
