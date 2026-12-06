@@ -1,0 +1,10 @@
+numpy
+pandas
+matplotlib
+astropy
+sunpy[all]
+drms
+reproject
+aiapy
+mpl-animators
+jupyter
