@@ -32,7 +32,6 @@ The mapping datasets are organized year-wise, covering:
 | Start year | 2014 |
 | End year | 2024 |
 | Total period | 11 years |
-| File format | CSV |
 | Primary identifiers | NOAA AR and HARP numbers |
 
 ## Mapping Methodology
