@@ -1,2 +1,32 @@
-data/aia_reprojected/2023.zip filter=lfs diff=lfs merge=lfs -text
-data/aia_reprojected/2024.zip filter=lfs diff=lfs merge=lfs -text
+# Automatically normalize text file line endings
+* text=auto
+
+# Source code
+*.py text eol=lf
+*.ipynb text eol=lf
+*.md text eol=lf
+*.txt text eol=lf
+*.csv text eol=lf
+*.json text eol=lf
+*.yml text eol=lf
+*.yaml text eol=lf
+
+# Scientific data files - Git LFS
+*.fits filter=lfs diff=lfs merge=lfs -text
+*.fit filter=lfs diff=lfs merge=lfs -text
+*.fts filter=lfs diff=lfs merge=lfs -text
+
+# Compressed datasets - Git LFS
+*.zip filter=lfs diff=lfs merge=lfs -text
+*.tar.gz filter=lfs diff=lfs merge=lfs -text
+
+# Images
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.tiff binary
+
+# Documents
+*.pdf binary
+*.pptx binary
+*.docx binary
