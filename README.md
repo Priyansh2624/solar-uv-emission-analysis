@@ -28,12 +28,6 @@ The project follows this workflow:
 
 The current measurement sums the intensities of selected pixels. Because that sum depends on both brightness and the number of selected pixels, active-region size and mean intensity are also relevant when comparing regions.
 
-## Project status
-
-This research is **in progress**. Initial work includes NOAA data processing, observation scans, active-region matching, image-alignment methods, and tests of UV intensity extraction.
-
-The complete multi-year dataset still needs validation. Statistical comparisons, final figures, and scientific conclusions are planned. Machine-learning prediction of UV emission is a possible future extension.
-
 ## Repository structure
 
 - `data/` — data and associated metadata
